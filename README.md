@@ -4,7 +4,7 @@
 
 I build responsive, interactive web experiences with a focus on clean interfaces, practical functionality, and thoughtful user experience. I enjoy turning ideas into working projects and strengthening my frontend skills by building, testing, and improving real applications.
 
-- 🌱 Currently developing my skills in modern frontend development and JavaScript.
+- 🌱 Continuously developing my skills in frontend engineering and JavaScript.
 - 💻 Working primarily with **HTML, CSS, and JavaScript**.
 - 🔍 Interested in interactive dashboards, e-commerce experiences, and data-driven interfaces.
 - 🤝 Open to learning opportunities, collaboration, and junior frontend opportunities.
@@ -25,27 +25,30 @@ I build responsive, interactive web experiences with a focus on clean interfaces
 
 ### Featured Projects
 
-| Project | Description | Repository |
+| Project | What it demonstrates | Repository |
 |---|---|---|
-| **Fiscaly** | A personal finance dashboard focused on presenting financial information through an interactive interface. | [View project](https://github.com/CDS-hub01/Fiscaly) |
-| **NewsFlow** | A news dashboard project built around retrieving and presenting news content. | [View project](https://github.com/CDS-hub01/NewsFlow) |
-| **TradeSphere** | A trading-platform frontend concept with multiple application pages and interface flows. | [View project](https://github.com/CDS-hub01/tradesphere) |
-| **LUXE Hair** | A multi-page hair e-commerce frontend with shopping and product-related pages. | [View project](https://github.com/CDS-hub01/luxe-hair-ecommerce) |
-| **EMBER Fashion** | A fashion e-commerce website project with product and shopping pages. | [View project](https://github.com/CDS-hub01/Ember-fashion-website) |
+| **Fiscaly** | A personal finance dashboard concept with interactive financial views, sample data, and theme switching. | [View project](https://github.com/CDS-hub01/Fiscaly) |
+| **TradeSphere** | A multi-page simulated trading dashboard with market-data integrations, charts, and portfolio state. | [View project](https://github.com/CDS-hub01/tradesphere) |
+| **NewsFlow** | A news dashboard that retrieves and presents news content through a category-based interface. | [View project](https://github.com/CDS-hub01/NewsFlow) |
+| **NairaWatch** | A currency and cryptocurrency dashboard with API-powered market information and conversion features. | [View project](https://github.com/CDS-hub01/NairaWatch-) |
+| **LUXE Hair** | A multi-page hair e-commerce frontend with product browsing, cart interactions, and a checkout demonstration. | [View project](https://github.com/CDS-hub01/luxe-hair-ecommerce) |
+| **EMBER Fashion** | A fashion storefront with product filtering, product details, and persistent browser cart functionality. | [View project](https://github.com/CDS-hub01/Ember-fashion-website) |
+| **Solace Commercial Solar** | A responsive commercial solar landing page with an illustrative savings estimator and PDF report generation. | [View project](https://github.com/CDS-hub01/solace-commercial-solar) |
 
 ---
 
 ### What I'm Working Toward
 
 - Writing maintainable, well-structured frontend code.
-- Improving responsive design and accessibility.
+- Improving responsive design, accessibility, and interface quality.
 - Becoming more confident with JavaScript, APIs, and modern development workflows.
-- Building useful projects that demonstrate practical frontend skills.
+- Building useful projects that demonstrate practical frontend engineering skills.
 
 ---
 
 ### Let's Connect
 
 - **GitHub:** [@CDS-hub01](https://github.com/CDS-hub01)
+- **LinkedIn:** [Christian Sokari](https://www.linkedin.com/in/christian-sokari-53a682281)
 
 Thanks for visiting my profile!
