@@ -1,13 +1,13 @@
-# Hi, I'm Christian Sokari 👋
+# Hi, I'm Christian Sokari 
 
 ### Frontend Developer | HTML, CSS & JavaScript
 
 I build responsive, interactive web experiences with a focus on clean interfaces, practical functionality, and thoughtful user experience. I enjoy turning ideas into working projects and strengthening my frontend skills by building, testing, and improving real applications.
 
-- 🌱 Continuously developing my skills in frontend engineering and JavaScript.
-- 💻 Working primarily with **HTML, CSS, and JavaScript**.
-- 🔍 Interested in interactive dashboards, e-commerce experiences, and data-driven interfaces.
-- 🤝 Open to learning opportunities, collaboration, and junior frontend opportunities.
+-  Continuously developing my skills in frontend engineering and JavaScript.
+-  Working primarily with **HTML, CSS, and JavaScript**.
+-  Interested in interactive dashboards, e-commerce experiences, and data-driven interfaces.
+-  Open to learning opportunities, collaboration, and junior frontend opportunities.
 
 ---
 
